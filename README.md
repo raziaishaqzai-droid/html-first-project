@@ -1,17 +1,23 @@
-# Coffee Shop Website
+# HTML First Project
 
-A responsive coffee shop website built with HTML, CSS, and JavaScript.
+A basic HTML project created for learning and practicing HTML fundamentals.
 
 ## Features
-- Modern and responsive design
-- Coffee menu and product display
-- User-friendly interface
-- Interactive JavaScript features
+- HTML structure
+- Images
+- Video
+- Audio
+- Basic webpage layout
 
 ## Technologies
 - HTML
-- CSS
-- JavaScript
+
+## Purpose
+This project was created to practice the basic concepts of HTML.
 
 ## Author
 Razia Ishaqzai
+
+## Screenshot
+
+![HTML First Project](Screenshot%20(57).png)
